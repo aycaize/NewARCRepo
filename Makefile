@@ -19,8 +19,13 @@ FRAMEWORK_DIR   := vendor/ARC-AGI-3-Agents
 COMP_SLUG       := arc-prize-2026-arc-agi-3
 GAME            ?=
 STEPS           ?= 200
+DUCK_DIR        := vendor/duck-harness/ARC3-Inference
+DUCK_UV         := $(abspath $(VENV)/bin/uv)
+DUCK_USERNAME   ?= $(shell $(VENV_PY) -c "import json; print(json.load(open('notebooks/kernel-metadata.json'))['id'].split('/')[0])")
+DUCK_RUN_NAME   ?= duck-v44
+DUCK_LOG_DIR    ?= $(abspath logs/v44/duck-dry-run)
 
-.PHONY: help setup play-local pull-sample notebook submit status verify-local clean _check-kaggle
+.PHONY: help setup play-local pull-sample notebook submit status verify-local duck-setup duck-package duck-push duck-status rag-analyze clean _check-kaggle
 
 _check-kaggle:
 	@if [ ! -s .kaggle/access_token ]; then \
@@ -79,6 +84,47 @@ submit: notebook _check-kaggle ## Build notebook and push to Kaggle (one-line su
 status: _check-kaggle ## Show the status of your most recent Kaggle kernel run
 	@KERNEL_ID=$$(python3 -c "import json; print(json.load(open('notebooks/kernel-metadata.json'))['id'])"); \
 	$(KAGGLE) kernels status $$KERNEL_ID
+
+duck-setup: ## Install the published Duck/TAAF base dependencies (no model download)
+	@test -f "$(DUCK_DIR)/Makefile" || { \
+		echo "ERROR: vendor/duck-harness is missing."; \
+		echo "       Clone https://github.com/Tufalabs/duck-harness there first."; \
+		exit 1; \
+	}
+	@test -x "$(DUCK_UV)" || $(VENV_PIP) install uv
+	cd "$(DUCK_DIR)" && "$(DUCK_UV)" sync --locked
+
+duck-package: _check-kaggle ## Build v44 Duck Kaggle bundles locally; upload nothing
+	@test -x "$(DUCK_DIR)/.venv/bin/python" || { echo "ERROR: run 'make duck-setup' first."; exit 1; }
+	PATH="$(abspath $(DUCK_DIR)/.venv/bin):$$PATH" \
+	KAGGLE_API_TOKEN=$$(cat .kaggle/access_token) \
+	MPLCONFIGDIR="$(abspath logs/v44/matplotlib-cache)" \
+	$(MAKE) -C "$(DUCK_DIR)" kaggle-duck \
+		UV="$(DUCK_UV)" KAGGLE_USERNAME="$(DUCK_USERNAME)" \
+		RUN_NAME="$(DUCK_RUN_NAME)" KAGGLE_KERNEL_SLUG="$(DUCK_RUN_NAME)" \
+		KAGGLE_DATASET_REF="$(DUCK_USERNAME)/taaf-$(DUCK_RUN_NAME)-source" \
+		KAGGLE_MAKE_SHARE_VERSION=true KAGGLE_DRY_RUN=true \
+		EXPERIMENTS_DIR="$(DUCK_LOG_DIR)"
+
+duck-push: _check-kaggle ## Upload private v44 Duck source dataset and Kaggle notebook
+	@test -x "$(DUCK_DIR)/.venv/bin/python" || { echo "ERROR: run 'make duck-setup' first."; exit 1; }
+	PATH="$(abspath $(DUCK_DIR)/.venv/bin):$$PATH" \
+	KAGGLE_API_TOKEN=$$(cat .kaggle/access_token) \
+	MPLCONFIGDIR="$(abspath logs/v44/matplotlib-cache)" \
+	$(MAKE) -C "$(DUCK_DIR)" kaggle-duck \
+		UV="$(DUCK_UV)" KAGGLE_USERNAME="$(DUCK_USERNAME)" \
+		RUN_NAME="$(DUCK_RUN_NAME)" KAGGLE_KERNEL_SLUG="$(DUCK_RUN_NAME)" \
+		KAGGLE_DATASET_REF="$(DUCK_USERNAME)/taaf-$(DUCK_RUN_NAME)-source" \
+		KAGGLE_MAKE_SHARE_VERSION=true KAGGLE_DRY_RUN=false \
+		EXPERIMENTS_DIR="$(DUCK_LOG_DIR)"
+
+duck-status: _check-kaggle ## Show the v44 Duck Kaggle notebook status
+	KAGGLE_API_TOKEN=$$(cat .kaggle/access_token) \
+	$(VENV)/bin/kaggle kernels status "$(DUCK_USERNAME)/$(DUCK_RUN_NAME)"
+
+rag-analyze: ## Run v43 analysis and export the v44 success-memory corpus
+	$(VENV_PY) scripts/analyze_rag_retrieval.py \
+		--success-corpus "$(DUCK_DIR)/inference/agent/rag_success_memory.json"
 
 clean: ## Remove generated artefacts (venv, downloaded games, vendored repos)
 	rm -rf $(VENV) vendor environment_files recordings notebooks/submission.ipynb \

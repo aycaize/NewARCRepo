@@ -1,0 +1,62 @@
+benchmark.label : duck-v42
+benchmark.solver: HarnessSolver(label='duck-harness', runtime_environment=None, job_dir=None, soft_end_time=None, minimal_diagnostics=False, model='local', analyzer_timeout=900.0, max_actions_per_game=None, max_runtime_s_per_game=7920.0, concurrency=28, save_request_logs=False, start_local_server=False, local_server_config='', local_server_api_key_file='', local_server_repo_dir='/home/guler/ARC-AGI-3-Kaggle-Starter/vendor/duck-harness/ARC3-Inference', local_server_port=None, local_server_tensor_parallel_size=None, local_server_count=1, cancel_drain_timeout_s=120.0)
+benchmark.passes: 1
+benchmark.games : 25
+git status:
+  ARC3-Inference                   7652836     clean  main                      Refactor README for clarity and formatting
+  tufa-arc-agi-framework           7652836     clean  main                      Refactor README for clarity and formatting
+deploy.kaggle: working_dir             = /kaggle/working
+deploy.kaggle: run_as_submission       = False
+deploy.kaggle: competition_rerun       = False
+deploy.kaggle: soft_end_time           = 2026-08-23 23:04:35.256603
+---
+benchmark: regenerated diagnostics in /kaggle/working in 0.53s
+benchmark: duck-v42
+solver:    duck-harness
+games:     0
+passes:    1
+runs:      0 (won: 0)
+started:   2026-08-23 14:24:12
+ended:     2026-08-23 14:24:12
+duration:  0s
+mean score:    —
+median score:  —
+total actions: 0
+total tokens:  0
+generated tokens/sec: 0.00 (job wallclock)
+total wallclock: 0.0s
+
+per-game (mean across passes):
+
+diagnostics: /kaggle/working/diagnostics.html
+taaf.kaggle: teardown command: "$PYTHON" - <<'PYTEARDOWN'
+import os
+import shutil
+import signal
+import time
+from pathlib import Path
+
+WORKING_DIR = Path(os.environ['TAAF_KAGGLE_WORKING_DIR'])
+pid_path = WORKING_DIR / 'vllm-openai-server.pid'
+site_packages = WORKING_DIR / 'vllm-site-packages'
+if pid_path.exists():
+    try:
+        pid = int(pid_path.read_text(encoding='utf-8').strip())
+        print('Stopping vLLM server', flush=True)
+        os.kill(pid, signal.SIGTERM)
+        deadline = time.monotonic() + 30
+        while time.monotonic() < deadline:
+            try:
+                os.kill(pid, 0)
+            except OSError:
+                break
+            time.sleep(1)
+        else:
+            os.kill(pid, signal.SIGKILL)
+    except Exception as exc:
+        print(f'Could not stop vLLM server cleanly: {exc!r}', flush=True)
+    pid_path.unlink(missing_ok=True)
+shutil.rmtree(site_packages, ignore_errors=True)
+print(f'Removed temporary vLLM install at {site_packages}', flush=True)
+
+PYTEARDOWN

@@ -1,0 +1,17 @@
+/home/guler/ARC-AGI-3-Kaggle-Starter/scripts/train_world_model.py:26: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.transformer = nn.TransformerEncoder(layer, 2)
+/home/guler/ARC-AGI-3-Kaggle-Starter/scripts/train_world_model.py:100: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:822.)
+  running += float(loss) * len(x)
+train_games=20 test_games=['ar25', 'ft09', 'ls20', 'sb26', 'tn36']
+device=cpu parameters=150882
+epoch=1 train_loss=1.412195
+epoch=2 train_loss=0.693796
+epoch=3 train_loss=0.532777
+epoch=4 train_loss=0.439688
+epoch=5 train_loss=0.403469
+test_transitions=1005 next_color_accuracy=0.674751
+persistence_accuracy=0.998725
+level_positives=0 level_average_precision=nan
+death_positives=8 death_average_precision=0.006599
+saved models/v26_world_model.pt

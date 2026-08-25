@@ -1,0 +1,31 @@
+{
+  "cross_game_retrieval_rate": 1.0,
+  "estimated_retrieval_tokens_distribution": {
+    "max": 267,
+    "mean": 206.68074003795067,
+    "median": 206.0,
+    "min": 200,
+    "q1": 200.0,
+    "q3": 207.0
+  },
+  "failure_context_lift": 0.7982958579881657,
+  "failure_context_prevalence": 0.061669829222011384,
+  "failure_context_queries": 260,
+  "failure_context_retrieval_rate_at_k": 0.04923076923076923,
+  "games": 25,
+  "mean_unique_source_games_at_k": 2.47865275142315,
+  "records": 4216,
+  "similarity_distribution": {
+    "max": 9.0,
+    "mean": 7.779634777030736,
+    "median": 7.948215183509301,
+    "min": 3.6366946778711484,
+    "q1": 7.8125,
+    "q3": 8.0
+  },
+  "success_context_lift": 1.6327991452991453,
+  "success_context_prevalence": 0.07400379506641366,
+  "success_context_queries": 312,
+  "success_context_retrieval_rate_at_k": 0.12083333333333333,
+  "top_k": 10
+}

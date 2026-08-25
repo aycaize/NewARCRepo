@@ -1,0 +1,72 @@
+{
+  "facts": [
+    {
+      "text": "Initial scene has a color-4 left arrow at rows 44-49, cols 46-51; color-9 target lies at rows 24-35, cols 60-63."
+    },
+    {
+      "text": "Clicking the color-4 arrow changed only top status cell (row 0, col 63) from 7 to 4, indicating a queued/selected left command."
+    },
+    {
+      "text": "After selecting the arrow, clicking the track's b block expanded the top-right color-4 meter from 1 to 3 cells while the playfield stayed unchanged."
+    },
+    {
+      "text": "A repeated click on the horizontal b hinge left the playfield unchanged and added only one more color-4 cell to the top-row meter, falsifying the increasing-charge hypothesis."
+    },
+    {
+      "text": "Clicking the color-9 target moved the color-4/b vehicle from cols 46-51 to 52-57 (six columns right) and changed terrain boundaries; target interaction is productive."
+    },
+    {
+      "text": "A second target click again moved the vehicle six columns right, to cols 56-61; repeated target clicks reliably drive the crossing."
+    },
+    {
+      "text": "Three target clicks shifted the upper terrain edge left by 4 columns and the lower terrain/vehicle right by 4 columns per step; the vehicle is now clipped at the right edge (cols 60-63)."
+    },
+    {
+      "text": "A fourth click on the color-9 region changed only the top meter, confirming the rightward translation is at its limit."
+    },
+    {
+      "text": "Clicking the color-4 arrow at the right-edge configuration produced no playfield change, so it does not reverse the motion from its colored body."
+    },
+    {
+      "text": "At maximum separation, upper land ends at col 19 and the color-5 bridge begins at col 20, while lower land fills through the right edge; this appears to be a deliberate aligned configuration."
+    },
+    {
+      "text": "Clicks on the bridge body and hinge at the maximum configuration were inert; the color-4 piece is now directly below the color-9 goal at the right edge."
+    },
+    {
+      "text": "Clicking the color-9 goal after the terrain stabilized was inert, falsifying direct long-range target transfer."
+    },
+    {
+      "text": "An adjacent upward click was inert; across diverse locations, only the top color-4 bar consistently advances, suggesting progression is time/click driven."
+    },
+    {
+      "text": "Clicking color-5 at (54,29) reproducibly advances the top color-4 bar by two cells."
+    },
+    {
+      "text": "The same bridge-body coordinate can advance the bar by either one or two cells, so gain size is timing-dependent rather than location-specific."
+    },
+    {
+      "text": "After the terrain reached its extreme configuration, every subsequent action has only extended the top color-4 bar."
+    },
+    {
+      "text": "Top bar left edge reached col 41; bridge hinge is at cols 38-39."
+    },
+    {
+      "text": "Top color-4 bar now begins exactly at cols 38-39, matching the bridge hinge coordinates."
+    },
+    {
+      "text": "Clicking the bridge hinge when the top bar aligned at cols 38-39 was inert, falsifying the hinge-timing hypothesis."
+    },
+    {
+      "text": "Reaching top-bar col 32 caused no playfield transition."
+    },
+    {
+      "text": "Top bar reached col 20 without a playfield transition."
+    },
+    {
+      "text": "Top bar is filled with color 4 except col 0."
+    }
+  ],
+  "failed_ideas": [],
+  "hypotheses": []
+}

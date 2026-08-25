@@ -1,0 +1,84 @@
+.venv/bin/python scripts/play_local.py --game r11l --max-steps 60
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-08-22 18:54:12 | INFO | Got anonymous API key: f6101442-fcae-4cec-be11-c6639ca32480
+Got anonymous API key: f6101442-fcae-4cec-be11-c6639ca32480
+2026-08-22 18:54:12 | INFO | You can register for an API key at https://three.arcprize.org
+You can register for an API key at https://three.arcprize.org
+2026-08-22 18:54:13 | INFO | Successfully fetched 25 environment(s) from API
+Successfully fetched 25 environment(s) from API
+=== [1/1] r11l ===
+2026-08-22 18:54:13 | INFO | Created new scorecard: d6135c1e-464f-4ea4-9b41-a1f453bfe1f5
+Created new scorecard: d6135c1e-464f-4ea4-9b41-a1f453bfe1f5
+2026-08-22 18:54:13 | INFO | Successfully fetched metadata for game r11l
+Successfully fetched metadata for game r11l
+2026-08-22 18:54:13 | INFO | Successfully loaded game class R11l from environment_files/r11l/495a7899/r11l.py
+Successfully loaded game class R11l from environment_files/r11l/495a7899/r11l.py
+r11l - ACTION2: count 0, levels completed 0, avg fps 0.0)
+r11l - ACTION6: count 1, levels completed 0, avg fps 10.0)
+r11l - ACTION2: count 2, levels completed 0, avg fps 20.0)
+r11l - ACTION2: count 3, levels completed 0, avg fps 30.0)
+r11l - ACTION3: count 4, levels completed 0, avg fps 40.0)
+r11l - ACTION4: count 5, levels completed 0, avg fps 50.0)
+r11l - ACTION2: count 6, levels completed 0, avg fps 60.0)
+r11l - ACTION2: count 7, levels completed 0, avg fps 70.0)
+r11l - ACTION5: count 8, levels completed 0, avg fps 80.0)
+r11l - ACTION6: count 9, levels completed 0, avg fps 90.0)
+r11l - ACTION2: count 10, levels completed 0, avg fps 100.0)
+r11l - ACTION2: count 11, levels completed 0, avg fps 110.0)
+r11l - ACTION7: count 12, levels completed 0, avg fps 120.0)
+r11l - ACTION4: count 13, levels completed 0, avg fps 130.0)
+r11l - ACTION6: count 14, levels completed 0, avg fps 140.0)
+r11l - ACTION2: count 15, levels completed 0, avg fps 150.0)
+r11l - ACTION7: count 16, levels completed 0, avg fps 160.0)
+r11l - ACTION5: count 17, levels completed 0, avg fps 170.0)
+r11l - ACTION3: count 18, levels completed 0, avg fps 180.0)
+r11l - ACTION1: count 19, levels completed 0, avg fps 190.0)
+r11l - ACTION3: count 20, levels completed 0, avg fps 200.0)
+r11l - ACTION6: count 21, levels completed 0, avg fps 210.0)
+r11l - ACTION6: count 22, levels completed 0, avg fps 220.0)
+r11l - ACTION7: count 23, levels completed 0, avg fps 230.0)
+r11l - ACTION1: count 24, levels completed 0, avg fps 240.0)
+r11l - ACTION2: count 25, levels completed 0, avg fps 250.0)
+r11l - ACTION2: count 26, levels completed 0, avg fps 260.0)
+r11l - ACTION1: count 27, levels completed 0, avg fps 270.0)
+r11l - ACTION1: count 28, levels completed 0, avg fps 280.0)
+r11l - ACTION3: count 29, levels completed 0, avg fps 290.0)
+r11l - ACTION2: count 30, levels completed 0, avg fps 300.0)
+r11l - ACTION1: count 31, levels completed 0, avg fps 310.0)
+r11l - ACTION5: count 32, levels completed 0, avg fps 320.0)
+r11l - ACTION2: count 33, levels completed 0, avg fps 330.0)
+r11l - ACTION1: count 34, levels completed 0, avg fps 340.0)
+r11l - ACTION6: count 35, levels completed 0, avg fps 350.0)
+r11l - ACTION2: count 36, levels completed 0, avg fps 360.0)
+r11l - ACTION1: count 37, levels completed 0, avg fps 370.0)
+r11l - ACTION2: count 38, levels completed 0, avg fps 380.0)
+r11l - ACTION1: count 39, levels completed 0, avg fps 390.0)
+r11l - ACTION6: count 40, levels completed 0, avg fps 400.0)
+r11l - ACTION3: count 41, levels completed 0, avg fps 410.0)
+r11l - ACTION6: count 42, levels completed 0, avg fps 420.0)
+r11l - ACTION7: count 43, levels completed 0, avg fps 430.0)
+r11l - ACTION2: count 44, levels completed 0, avg fps 440.0)
+r11l - ACTION3: count 45, levels completed 0, avg fps 450.0)
+r11l - ACTION3: count 46, levels completed 0, avg fps 460.0)
+r11l - ACTION5: count 47, levels completed 0, avg fps 470.0)
+r11l - ACTION3: count 48, levels completed 0, avg fps 480.0)
+r11l - ACTION7: count 49, levels completed 0, avg fps 490.0)
+r11l - ACTION5: count 50, levels completed 0, avg fps 500.0)
+r11l - ACTION2: count 51, levels completed 0, avg fps 510.0)
+r11l - ACTION2: count 52, levels completed 0, avg fps 520.0)
+r11l - ACTION2: count 53, levels completed 0, avg fps 530.0)
+r11l - ACTION6: count 54, levels completed 0, avg fps 540.0)
+r11l - ACTION7: count 55, levels completed 0, avg fps 550.0)
+r11l - ACTION7: count 56, levels completed 0, avg fps 560.0)
+r11l - ACTION6: count 57, levels completed 0, avg fps 570.0)
+r11l - ACTION2: count 58, levels completed 0, avg fps 580.0)
+r11l - ACTION6: count 59, levels completed 0, avg fps 590.0)
+r11l - RESET: count 60, levels completed 0, avg fps 600.0)
+Exiting: agent reached MAX_ACTIONS of 60, took 0.08 seconds (610.0 average fps)
+[LIFE] game=r11l result=GAME_OVER failed_life=1 actions=60 exact_unique_states=60 coarse_unique_states=1 exact_diversity=1.000000 coarse_diversity=0.016667 levels=0
+  → state=GameState.NOT_FINISHED, levels_completed=0, actions=61
+
+========= SUMMARY =========
+  r11l     levels=  0  actions=   61  state=GameState.NOT_FINISHED
+
+Aggregate scorecard score: 0.0

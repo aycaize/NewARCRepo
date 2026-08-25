@@ -1,0 +1,85 @@
+.venv/bin/python scripts/play_local.py --game sp80 --max-steps 60
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-08-22 18:54:11 | INFO | Got anonymous API key: ebfe935e-a36b-453e-a85c-66ad2d2714ba
+Got anonymous API key: ebfe935e-a36b-453e-a85c-66ad2d2714ba
+2026-08-22 18:54:11 | INFO | You can register for an API key at https://three.arcprize.org
+You can register for an API key at https://three.arcprize.org
+2026-08-22 18:54:11 | INFO | Successfully fetched 25 environment(s) from API
+Successfully fetched 25 environment(s) from API
+=== [1/1] sp80 ===
+2026-08-22 18:54:11 | INFO | Created new scorecard: 5e3e99aa-b5cf-4fa7-a272-d9210565b607
+Created new scorecard: 5e3e99aa-b5cf-4fa7-a272-d9210565b607
+2026-08-22 18:54:12 | INFO | Successfully fetched metadata for game sp80
+Successfully fetched metadata for game sp80
+2026-08-22 18:54:12 | INFO | Successfully loaded game class Sp80 from environment_files/sp80/589a99af/sp80.py
+Successfully loaded game class Sp80 from environment_files/sp80/589a99af/sp80.py
+sp80 - ACTION4: count 0, levels completed 0, avg fps 0.0)
+sp80 - ACTION7: count 1, levels completed 0, avg fps 10.0)
+sp80 - ACTION4: count 2, levels completed 0, avg fps 20.0)
+sp80 - ACTION5: count 3, levels completed 0, avg fps 30.0)
+sp80 - ACTION5: count 4, levels completed 0, avg fps 40.0)
+sp80 - ACTION6: count 5, levels completed 0, avg fps 50.0)
+sp80 - ACTION6: count 6, levels completed 0, avg fps 60.0)
+sp80 - ACTION1: count 7, levels completed 0, avg fps 70.0)
+sp80 - ACTION4: count 8, levels completed 0, avg fps 80.0)
+sp80 - ACTION3: count 9, levels completed 0, avg fps 90.0)
+sp80 - ACTION5: count 10, levels completed 0, avg fps 100.0)
+sp80 - ACTION1: count 11, levels completed 0, avg fps 110.0)
+sp80 - ACTION1: count 12, levels completed 0, avg fps 120.0)
+sp80 - ACTION2: count 13, levels completed 0, avg fps 130.0)
+sp80 - ACTION3: count 14, levels completed 0, avg fps 140.0)
+sp80 - ACTION6: count 15, levels completed 0, avg fps 150.0)
+sp80 - ACTION6: count 16, levels completed 0, avg fps 160.0)
+sp80 - ACTION6: count 17, levels completed 0, avg fps 170.0)
+sp80 - ACTION7: count 18, levels completed 0, avg fps 180.0)
+sp80 - ACTION3: count 19, levels completed 0, avg fps 190.0)
+sp80 - ACTION3: count 20, levels completed 0, avg fps 200.0)
+sp80 - ACTION5: count 21, levels completed 0, avg fps 210.0)
+sp80 - ACTION7: count 22, levels completed 0, avg fps 220.0)
+sp80 - ACTION7: count 23, levels completed 0, avg fps 230.0)
+sp80 - ACTION3: count 24, levels completed 0, avg fps 240.0)
+sp80 - ACTION2: count 25, levels completed 0, avg fps 250.0)
+sp80 - ACTION2: count 26, levels completed 0, avg fps 260.0)
+sp80 - ACTION7: count 27, levels completed 0, avg fps 270.0)
+sp80 - ACTION4: count 28, levels completed 0, avg fps 280.0)
+sp80 - ACTION3: count 29, levels completed 0, avg fps 290.0)
+sp80 - RESET: count 30, levels completed 0, avg fps 300.0)
+sp80 - ACTION2: count 31, levels completed 0, avg fps 310.0)
+sp80 - ACTION4: count 32, levels completed 0, avg fps 320.0)
+sp80 - ACTION3: count 33, levels completed 0, avg fps 330.0)
+sp80 - ACTION6: count 34, levels completed 0, avg fps 340.0)
+sp80 - ACTION7: count 35, levels completed 0, avg fps 318.18)
+sp80 - ACTION1: count 36, levels completed 0, avg fps 327.27)
+sp80 - ACTION4: count 37, levels completed 0, avg fps 336.36)
+sp80 - ACTION3: count 38, levels completed 0, avg fps 345.45)
+sp80 - ACTION7: count 39, levels completed 0, avg fps 354.55)
+sp80 - ACTION1: count 40, levels completed 0, avg fps 363.64)
+sp80 - ACTION2: count 41, levels completed 0, avg fps 372.73)
+sp80 - ACTION6: count 42, levels completed 0, avg fps 350.0)
+sp80 - ACTION2: count 43, levels completed 0, avg fps 358.33)
+sp80 - ACTION6: count 44, levels completed 0, avg fps 366.67)
+sp80 - ACTION1: count 45, levels completed 0, avg fps 375.0)
+sp80 - ACTION5: count 46, levels completed 0, avg fps 383.33)
+sp80 - ACTION2: count 47, levels completed 0, avg fps 361.54)
+sp80 - ACTION4: count 48, levels completed 0, avg fps 369.23)
+sp80 - ACTION5: count 49, levels completed 0, avg fps 306.25)
+sp80 - ACTION5: count 50, levels completed 0, avg fps 277.78)
+sp80 - ACTION5: count 51, levels completed 0, avg fps 268.42)
+sp80 - ACTION3: count 52, levels completed 0, avg fps 260.0)
+sp80 - ACTION4: count 53, levels completed 0, avg fps 265.0)
+sp80 - ACTION2: count 54, levels completed 0, avg fps 270.0)
+sp80 - ACTION4: count 55, levels completed 0, avg fps 275.0)
+sp80 - ACTION5: count 56, levels completed 0, avg fps 280.0)
+sp80 - RESET: count 57, levels completed 0, avg fps 271.43)
+sp80 - ACTION3: count 58, levels completed 0, avg fps 276.19)
+sp80 - ACTION1: count 59, levels completed 0, avg fps 280.95)
+sp80 - ACTION2: count 60, levels completed 0, avg fps 285.71)
+Exiting: agent reached MAX_ACTIONS of 60, took 0.21 seconds (290.48 average fps)
+[LIFE] game=sp80 result=GAME_OVER failed_life=1 actions=30 exact_unique_states=30 coarse_unique_states=5 exact_diversity=1.000000 coarse_diversity=0.166667 levels=0
+[LIFE] game=sp80 result=GAME_OVER failed_life=2 actions=26 exact_unique_states=26 coarse_unique_states=4 exact_diversity=1.000000 coarse_diversity=0.153846 levels=0
+  → state=GameState.NOT_FINISHED, levels_completed=0, actions=61
+
+========= SUMMARY =========
+  sp80     levels=  0  actions=   61  state=GameState.NOT_FINISHED
+
+Aggregate scorecard score: 0.0

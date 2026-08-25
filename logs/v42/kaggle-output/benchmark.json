@@ -1,0 +1,10 @@
+{
+  "label": "duck-v42",
+  "n_passes": 1,
+  "solver_label": "duck-harness",
+  "start_time": "2026-08-23T14:24:12.161746",
+  "end_time": "2026-08-23T14:24:12.162084",
+  "game_weights": null,
+  "periodic_save_interval_s": 600.0,
+  "game_runs": []
+}

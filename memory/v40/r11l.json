@@ -1,0 +1,186 @@
+{
+  "facts": [
+    {
+      "text": "Three connected marked nodes are centered near (6,36), (17,47), and (29,60); an isolated f-ring is near (39,21)."
+    },
+    {
+      "text": "Clicking connected node (6,36) was ineffective and changed only status cell (0,0) from 0 to 5."
+    },
+    {
+      "text": "Correct interaction starts by clicking the isolated f-ring; afterward follow the color-1 path to the next node."
+    },
+    {
+      "text": "After each successful click, follow the newly drawn color-1 path from the 0-surrounded active node to the 6-centered node."
+    },
+    {
+      "text": "Current route is nearing the bottom 3-surrounded endpoint; next active 6-node is at (28,54)."
+    },
+    {
+      "text": "The route now ends in vertically adjacent nodes: 6-center at (27,56), 3-surrounded f-center at (27,59)."
+    },
+    {
+      "text": "Click (27,56) was a coordinate miss; status cell (0,5) changed only. Try the adjacent center column 28."
+    },
+    {
+      "text": "At row 56, columns 27 and 28 are f border cells; the 6 center is column 29."
+    },
+    {
+      "text": "Once the 6-node overlaps the terminal area, do not click 6 again; click the adjacent 3-surrounded f endpoint."
+    },
+    {
+      "text": "Clicking endpoint (28,59) swapped its surrounding 3 and incoming 0 patterns; the endpoint is now 0-surrounded and likely requires confirmation."
+    },
+    {
+      "text": "Endpoint activation swaps the 3 and 0 surrounds; only after this swap should the adjacent 6-node be clicked."
+    },
+    {
+      "text": "Clicking (28,56) reliably toggles the adjacent 0/3 fields; it is a reversible switch, not an immediate finish."
+    },
+    {
+      "text": "From the 3-below state, (28,59) advances by swapping 3 upward and 0 downward; (28,56) does not advance from this state."
+    },
+    {
+      "text": "In the advanced arrangement, the relocated 3-pattern is centered near (29,53); target it instead of clicking the 6-node."
+    },
+    {
+      "text": "In the advanced state, clicking the upper 3-region reverses the swap; avoid it. The persistent isolated ring remains the likely confirmation control."
+    },
+    {
+      "text": "After swapping 0 into the lower endpoint, test the persistent ring center (39,21) as the route completion control."
+    },
+    {
+      "text": "After clearing the endpoint, clicking the persistent ring starts the next phase; continue following the color-1 path to the relocated 6-node."
+    },
+    {
+      "text": "Current phase route: active 0-node near (33,37) connects to 6-node at (30,45), then toward the 3-target near (28,54)."
+    },
+    {
+      "text": "The current active and 6 nodes are vertically aligned near column 29; next 6 center is at row 49."
+    },
+    {
+      "text": "At route adjacency, click the 3-surrounded f endpoint first; current endpoint is near (28,54)."
+    },
+    {
+      "text": "Confirmed phase cycle: follow 6 along path, click adjacent 3-endpoint to swap 0 in, then click persistent ring (39,21) to start the next phase."
+    },
+    {
+      "text": "Phase 3 begins with the 6-center near (34,35) and the 3-target near (29,49)."
+    },
+    {
+      "text": "Phase 3 current 6-center is at (32,42), with the 3-endpoint near (29,49)."
+    },
+    {
+      "text": "Phase 3 endpoint activation is at approximately (29,49); afterward confirm via ring (39,21)."
+    },
+    {
+      "text": "Phase 3 endpoint swap succeeded; click ring (39,21) next, repeating the established cycle."
+    },
+    {
+      "text": "Phase 4 starts with 6-center near (37,31) and 3-endpoint near (34,42)."
+    },
+    {
+      "text": "Phase 4 current 6-center is (34,36), directly above the 3-endpoint near (34,42)."
+    },
+    {
+      "text": "Phase 4 endpoint center is approximately (33,42); after its swap, click ring (39,21)."
+    },
+    {
+      "text": "Phase 4 endpoint swap succeeded; the reliable next action is ring center (39,21)."
+    },
+    {
+      "text": "Phase 5 starts with 6-center near (38,28) and 3-endpoint near (35,36)."
+    },
+    {
+      "text": "Phase 5 endpoint is near (35,36); after swapping it, confirm via ring (39,21)."
+    },
+    {
+      "text": "Phase 5 endpoint swap succeeded; click ring (39,21) next."
+    },
+    {
+      "text": "Level 2 has two route systems: isolated f-ring at (58,18) for f-nodes, and isolated c-ring near (40,51) for c-nodes."
+    },
+    {
+      "text": "In level 2, clicking ring (58,18) activates the c-system; its first 6-center is at (40,16) and the route branches to c-endpoints near (49,9) and (8,21)."
+    },
+    {
+      "text": "The c-system chose the left branch after activation; its relocated 6-center is near (34,15), heading toward the c-endpoint near (8,21)."
+    },
+    {
+      "text": "Current c-system 6-center is near (30,15), still moving toward the left c-endpoint."
+    },
+    {
+      "text": "The c-system 6-node is currently centered at about (29,15)."
+    },
+    {
+      "text": "At row 15 the c-node pattern is centered at column 30; click (29,15) was a miss."
+    },
+    {
+      "text": "When the branched c-system 6-node stops advancing, select a connected endpoint directly; test left endpoint (8,21)."
+    },
+    {
+      "text": "Selecting left c-endpoint (8,21) cleared it; confirm c-system progress with ring (58,18)."
+    },
+    {
+      "text": "After clearing the left c-endpoint, the next c-phase begins with 6-center near (47,14)."
+    },
+    {
+      "text": "Second c-phase current 6-center is near (44,12)."
+    },
+    {
+      "text": "Second c-phase 6-center is now near (43,12), moving toward the remaining c-endpoint."
+    },
+    {
+      "text": "When second c-phase movement stops, select the remaining c-endpoint at (49,9)."
+    },
+    {
+      "text": "Both c-endpoints have been cleared; confirm with ring (58,18), then expect the lower f-system to become active."
+    },
+    {
+      "text": "C-system includes a third phase: 6-center near (46,15) routes toward a 3/c endpoint near (31,15)."
+    },
+    {
+      "text": "Third c-phase current 6-center is near (42,14), approaching the final c-endpoint."
+    },
+    {
+      "text": "Third c-phase completed with an automatic 0/3 swap after clicking near (42,14); confirm via ring (58,18)."
+    },
+    {
+      "text": "C-system continues with another phase; current 6-center is near (47,16)."
+    },
+    {
+      "text": "When the upper control ring becomes 3-state, switch systems by clicking the lower isolated ring center near (40,51)."
+    },
+    {
+      "text": "Lower ring (40,51) activates a c-outlined route whose first 6-center is near (42,28)."
+    },
+    {
+      "text": "Lower-ring route current 6-center is near (47,20)."
+    },
+    {
+      "text": "Lower-ring route 6-center is now near (48,17)."
+    },
+    {
+      "text": "After the last move, the lower-ring route 6-center shifted from row 17 to row 16 at column 48."
+    },
+    {
+      "text": "Lower-ring route movement stopped near (48,17); next select connected 3-state endpoint (58,18)."
+    },
+    {
+      "text": "For lower-ring phases, after clearing an endpoint confirm with (40,51), not the upper ring."
+    },
+    {
+      "text": "Lower ring is centered around column 41, row 51; click (40,51) can miss after activation."
+    },
+    {
+      "text": "After clearing endpoint (58,18), lower-ring confirmation was inactive; remaining connected endpoint (31,15) likely must be cleared first."
+    },
+    {
+      "text": "Lower-ring branch required moving 0 from endpoint (58,18) to endpoint (31,15) before confirmation."
+    },
+    {
+      "text": "After confirming the branch transfer, the next lower-ring phase starts with 6-center near (47,28)."
+    }
+  ],
+  "failed_ideas": [],
+  "hypotheses": []
+}

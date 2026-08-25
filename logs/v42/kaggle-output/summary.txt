@@ -1,0 +1,16 @@
+benchmark: duck-v42
+solver:    duck-harness
+games:     0
+passes:    1
+runs:      0 (won: 0)
+started:   2026-08-23 14:24:12
+ended:     2026-08-23 14:24:12
+duration:  0s
+mean score:    —
+median score:  —
+total actions: 0
+total tokens:  0
+generated tokens/sec: 0.00 (job wallclock)
+total wallclock: 0.0s
+
+per-game (mean across passes):

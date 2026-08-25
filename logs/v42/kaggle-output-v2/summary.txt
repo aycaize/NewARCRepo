@@ -1,0 +1,41 @@
+benchmark: duck-v42
+solver:    duck-harness
+games:     25
+passes:    1
+runs:      25 (won: 0)
+started:   2026-08-23 14:43:16
+ended:     2026-08-23 16:55:44
+duration:  2h 12m 27s
+mean score:    2.12
+median score:  0.04
+total actions: 4216
+total tokens:  1569689
+generated tokens/sec: 197.50 (job wallclock)
+total wallclock: 198131.7s
+
+per-game (mean across passes):
+  ar25-0c556536: score=0.04, levels=1.0/8, actions=295, tokens=64333
+  bp35-0a0ad940: score=0.03, levels=1.0/9, actions=239, tokens=64620
+  cd82-fb555c5d: score=1.53, levels=1.0/6, actions=140, tokens=66046
+  cn04-2fe56bfb: score=0.27, levels=1.0/6, actions=121, tokens=65395
+  dc22-fdcac232: score=0.00, levels=0.0/6, actions=162, tokens=66157
+  ft09-0d8bbf25: score=14.29, levels=2.0/6, actions=27, tokens=41028
+  g50t-5849a774: score=0.00, levels=0.0/7, actions=167, tokens=64549
+  ka59-38d34dbb: score=3.57, levels=1.0/7, actions=156, tokens=65789
+  lf52-271a04aa: score=1.71, levels=1.0/10, actions=59, tokens=66213
+  lp85-305b61c3: score=2.78, levels=1.0/8, actions=89, tokens=65914
+  ls20-9607627b: score=9.71, levels=2.0/7, actions=178, tokens=56347
+  m0r0-492f87ba: score=0.00, levels=0.0/6, actions=524, tokens=63034
+  r11l-495a7899: score=4.76, levels=1.0/6, actions=61, tokens=66166
+  re86-8af5384d: score=0.00, levels=0.0/8, actions=160, tokens=56956
+  s5i5-18d95033: score=0.00, levels=0.0/8, actions=98, tokens=59166
+  sb26-7fbdac44: score=3.81, levels=2.0/8, actions=149, tokens=64917
+  sc25-635fd71a: score=0.00, levels=0.0/6, actions=205, tokens=64545
+  sk48-d8078629: score=0.00, levels=0.0/8, actions=172, tokens=65508
+  sp80-589a99af: score=0.00, levels=0.0/6, actions=393, tokens=63768
+  su15-1944f8ab: score=0.41, levels=1.0/9, actions=142, tokens=61764
+  tn36-ef4dde99: score=0.00, levels=0.0/7, actions=80, tokens=62155
+  tr87-cd924810: score=0.00, levels=0.0/6, actions=140, tokens=66455
+  tu93-0768757b: score=1.24, levels=2.0/9, actions=174, tokens=66171
+  vc33-5430563c: score=8.75, levels=2.0/7, actions=71, tokens=56796
+  wa30-ee6fef47: score=0.00, levels=0.0/9, actions=214, tokens=65897

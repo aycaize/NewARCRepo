@@ -1,0 +1,126 @@
+INFO:arc_agi.scorecard:Initialized ScorecardManager with idle_for=0:15:00 and max_open_for=3 days, 0:00:00
+2026-08-19 07:12:02 | INFO | Got anonymous API key: d8f2772f-3663-4b66-8ead-5af76b4c3598
+2026-08-19 07:12:02 | INFO | You can register for an API key at https://three.arcprize.org
+2026-08-19 07:12:02 | INFO | Successfully fetched 25 environment(s) from API
+[1/25] collecting dc22
+2026-08-19 07:12:02 | INFO | Created new scorecard: 328384a2-eb0f-4ad0-950b-cc69812c4cc7
+2026-08-19 07:12:03 | INFO | Successfully fetched metadata for game dc22
+2026-08-19 07:12:03 | INFO | Successfully loaded game class Dc22 from environment_files/dc22/fdcac232/dc22.py
+[LIFE] game=dc22 result=GAME_OVER failed_life=1 actions=127 exact_unique_states=83 coarse_unique_states=3 exact_diversity=0.653543 coarse_diversity=0.023622 levels=0
+[2/25] collecting bp35
+2026-08-19 07:12:04 | INFO | Successfully fetched metadata for game bp35
+2026-08-19 07:12:04 | INFO | Successfully loaded game class Bp35 from environment_files/bp35/0a0ad940/bp35.py
+[LIFE] game=bp35 result=GAME_OVER failed_life=1 actions=20 exact_unique_states=20 coarse_unique_states=6 exact_diversity=1.000000 coarse_diversity=0.300000 levels=0
+[LIFE] game=bp35 result=GAME_OVER failed_life=2 actions=26 exact_unique_states=26 coarse_unique_states=7 exact_diversity=1.000000 coarse_diversity=0.269231 levels=0
+[LIFE] game=bp35 result=GAME_OVER failed_life=3 actions=36 exact_unique_states=36 coarse_unique_states=6 exact_diversity=1.000000 coarse_diversity=0.166667 levels=0
+[LIFE] game=bp35 result=GAME_OVER failed_life=4 actions=38 exact_unique_states=38 coarse_unique_states=6 exact_diversity=1.000000 coarse_diversity=0.157895 levels=0
+[LIFE] game=bp35 result=GAME_OVER failed_life=5 actions=27 exact_unique_states=27 coarse_unique_states=8 exact_diversity=1.000000 coarse_diversity=0.296296 levels=0
+[LIFE] game=bp35 result=GAME_OVER failed_life=6 actions=31 exact_unique_states=31 coarse_unique_states=6 exact_diversity=1.000000 coarse_diversity=0.193548 levels=0
+[3/25] collecting m0r0
+2026-08-19 07:12:05 | INFO | Successfully fetched metadata for game m0r0
+2026-08-19 07:12:05 | INFO | Successfully loaded game class M0r0 from environment_files/m0r0/492f87ba/m0r0.py
+[LIFE] game=m0r0 result=GAME_OVER failed_life=1 actions=151 exact_unique_states=99 coarse_unique_states=11 exact_diversity=0.655629 coarse_diversity=0.072848 levels=0
+[4/25] collecting cn04
+2026-08-19 07:12:06 | INFO | Successfully fetched metadata for game cn04
+2026-08-19 07:12:06 | INFO | Successfully loaded game class Cn04 from environment_files/cn04/2fe56bfb/cn04.py
+[LIFE] game=cn04 result=GAME_OVER failed_life=1 actions=75 exact_unique_states=65 coarse_unique_states=24 exact_diversity=0.866667 coarse_diversity=0.320000 levels=0
+[LIFE] game=cn04 result=GAME_OVER failed_life=2 actions=75 exact_unique_states=49 coarse_unique_states=21 exact_diversity=0.653333 coarse_diversity=0.280000 levels=0
+[5/25] collecting sc25
+2026-08-19 07:12:06 | INFO | Successfully fetched metadata for game sc25
+2026-08-19 07:12:06 | INFO | Successfully loaded game class Sc25 from environment_files/sc25/635fd71a/sc25.py
+[LIFE] game=sc25 result=GAME_OVER failed_life=1 actions=79 exact_unique_states=60 coarse_unique_states=1 exact_diversity=0.759494 coarse_diversity=0.012658 levels=0
+[LIFE] game=sc25 result=GAME_OVER failed_life=2 actions=82 exact_unique_states=54 coarse_unique_states=1 exact_diversity=0.658537 coarse_diversity=0.012195 levels=0
+[6/25] collecting cd82
+2026-08-19 07:12:07 | INFO | Successfully fetched metadata for game cd82
+2026-08-19 07:12:07 | INFO | Successfully loaded game class Cd82 from environment_files/cd82/fb555c5d/cd82.py
+[LEVEL] game=cd82 from=0 to=1 actions=86 exact_unique_states=71 coarse_unique_states=16 exact_diversity=0.825581 coarse_diversity=0.186047 levels=1
+[LIFE] game=cd82 result=GAME_OVER failed_life=1 actions=186 exact_unique_states=155 coarse_unique_states=17 exact_diversity=0.833333 coarse_diversity=0.091398 levels=1
+[LEVEL] game=cd82 from=0 to=1 actions=0 exact_unique_states=0 coarse_unique_states=0 exact_diversity=0.000000 coarse_diversity=0.000000 levels=1
+[7/25] collecting sk48
+2026-08-19 07:12:08 | INFO | Successfully fetched metadata for game sk48
+2026-08-19 07:12:08 | INFO | Successfully loaded game class Sk48 from environment_files/sk48/d8078629/sk48.py
+[8/25] collecting tr87
+2026-08-19 07:12:09 | INFO | Successfully fetched metadata for game tr87
+2026-08-19 07:12:09 | INFO | Successfully loaded game class Tr87 from environment_files/tr87/cd924810/tr87.py
+[LIFE] game=tr87 result=GAME_OVER failed_life=1 actions=193 exact_unique_states=128 coarse_unique_states=10 exact_diversity=0.663212 coarse_diversity=0.051813 levels=0
+[9/25] collecting wa30
+2026-08-19 07:12:10 | INFO | Successfully fetched metadata for game wa30
+2026-08-19 07:12:10 | INFO | Successfully loaded game class Wa30 from environment_files/wa30/ee6fef47/wa30.py
+[10/25] collecting lp85
+2026-08-19 07:12:11 | INFO | Successfully fetched metadata for game lp85
+2026-08-19 07:12:11 | INFO | Successfully loaded game class Lp85 from environment_files/lp85/305b61c3/lp85.py
+[11/25] collecting s5i5
+2026-08-19 07:12:11 | INFO | Successfully fetched metadata for game s5i5
+2026-08-19 07:12:12 | INFO | Successfully loaded game class S5i5 from environment_files/s5i5/18d95033/s5i5.py
+[LIFE] game=s5i5 result=GAME_OVER failed_life=1 actions=191 exact_unique_states=51 coarse_unique_states=1 exact_diversity=0.267016 coarse_diversity=0.005236 levels=0
+[12/25] collecting ar25
+2026-08-19 07:12:12 | INFO | Successfully fetched metadata for game ar25
+2026-08-19 07:12:12 | INFO | Successfully loaded game class Ar25 from environment_files/ar25/0c556536/ar25.py
+[LIFE] game=ar25 result=GAME_OVER failed_life=1 actions=84 exact_unique_states=74 coarse_unique_states=5 exact_diversity=0.880952 coarse_diversity=0.059524 levels=0
+[LIFE] game=ar25 result=GAME_OVER failed_life=2 actions=87 exact_unique_states=78 coarse_unique_states=5 exact_diversity=0.896552 coarse_diversity=0.057471 levels=0
+[13/25] collecting g50t
+2026-08-19 07:12:13 | INFO | Successfully fetched metadata for game g50t
+2026-08-19 07:12:13 | INFO | Successfully loaded game class G50t from environment_files/g50t/5849a774/g50t.py
+[LIFE] game=g50t result=GAME_OVER failed_life=1 actions=130 exact_unique_states=109 coarse_unique_states=2 exact_diversity=0.838462 coarse_diversity=0.015385 levels=0
+[14/25] collecting ka59
+2026-08-19 07:12:14 | INFO | Successfully fetched metadata for game ka59
+2026-08-19 07:12:14 | INFO | Successfully loaded game class Ka59 from environment_files/ka59/38d34dbb/ka59.py
+[LIFE] game=ka59 result=GAME_OVER failed_life=1 actions=139 exact_unique_states=82 coarse_unique_states=1 exact_diversity=0.589928 coarse_diversity=0.007194 levels=0
+[15/25] collecting lf52
+2026-08-19 07:12:15 | INFO | Successfully fetched metadata for game lf52
+2026-08-19 07:12:15 | INFO | Successfully loaded game class Lf52 from environment_files/lf52/271a04aa/lf52.py
+[LIFE] game=lf52 result=GAME_OVER failed_life=1 actions=122 exact_unique_states=122 coarse_unique_states=1 exact_diversity=1.000000 coarse_diversity=0.008197 levels=0
+[16/25] collecting ls20
+2026-08-19 07:12:17 | INFO | Successfully fetched metadata for game ls20
+2026-08-19 07:12:17 | INFO | Successfully loaded game class Ls20 from environment_files/ls20/9607627b/ls20.py
+[LIFE] game=ls20 result=GAME_OVER failed_life=1 actions=197 exact_unique_states=131 coarse_unique_states=2 exact_diversity=0.664975 coarse_diversity=0.010152 levels=0
+[17/25] collecting re86
+2026-08-19 07:12:18 | INFO | Successfully fetched metadata for game re86
+2026-08-19 07:12:18 | INFO | Successfully loaded game class Re86 from environment_files/re86/8af5384d/re86.py
+[LIFE] game=re86 result=GAME_OVER failed_life=1 actions=137 exact_unique_states=100 coarse_unique_states=1 exact_diversity=0.729927 coarse_diversity=0.007299 levels=0
+[18/25] collecting ft09
+2026-08-19 07:12:19 | INFO | Successfully fetched metadata for game ft09
+2026-08-19 07:12:19 | INFO | Successfully loaded game class Ft09 from environment_files/ft09/0d8bbf25/ft09.py
+[LIFE] game=ft09 result=GAME_OVER failed_life=1 actions=36 exact_unique_states=34 coarse_unique_states=1 exact_diversity=0.944444 coarse_diversity=0.027778 levels=0
+[LIFE] game=ft09 result=GAME_OVER failed_life=2 actions=34 exact_unique_states=34 coarse_unique_states=1 exact_diversity=1.000000 coarse_diversity=0.029412 levels=0
+[LIFE] game=ft09 result=GAME_OVER failed_life=3 actions=40 exact_unique_states=38 coarse_unique_states=2 exact_diversity=0.950000 coarse_diversity=0.050000 levels=0
+[LIFE] game=ft09 result=GAME_OVER failed_life=4 actions=34 exact_unique_states=34 coarse_unique_states=1 exact_diversity=1.000000 coarse_diversity=0.029412 levels=0
+[LIFE] game=ft09 result=GAME_OVER failed_life=5 actions=38 exact_unique_states=37 coarse_unique_states=2 exact_diversity=0.973684 coarse_diversity=0.052632 levels=0
+[19/25] collecting sb26
+2026-08-19 07:12:19 | INFO | Successfully fetched metadata for game sb26
+2026-08-19 07:12:19 | INFO | Successfully loaded game class Sb26 from environment_files/sb26/7fbdac44/sb26.py
+[20/25] collecting vc33
+2026-08-19 07:12:22 | INFO | Successfully fetched metadata for game vc33
+2026-08-19 07:12:22 | INFO | Successfully loaded game class Vc33 from environment_files/vc33/5430563c/vc33.py
+[LIFE] game=vc33 result=GAME_OVER failed_life=1 actions=171 exact_unique_states=51 coarse_unique_states=4 exact_diversity=0.298246 coarse_diversity=0.023392 levels=0
+[21/25] collecting su15
+2026-08-19 07:12:22 | INFO | Successfully fetched metadata for game su15
+2026-08-19 07:12:22 | INFO | Successfully loaded game class Su15 from environment_files/su15/1944f8ab/su15.py
+[LIFE] game=su15 result=GAME_OVER failed_life=1 actions=186 exact_unique_states=66 coarse_unique_states=1 exact_diversity=0.354839 coarse_diversity=0.005376 levels=0
+[22/25] collecting r11l
+2026-08-19 07:12:23 | INFO | Successfully fetched metadata for game r11l
+2026-08-19 07:12:23 | INFO | Successfully loaded game class R11l from environment_files/r11l/495a7899/r11l.py
+[LEVEL] game=r11l from=0 to=1 actions=53 exact_unique_states=53 coarse_unique_states=2 exact_diversity=1.000000 coarse_diversity=0.037736 levels=1
+[LIFE] game=r11l result=GAME_OVER failed_life=1 actions=113 exact_unique_states=113 coarse_unique_states=3 exact_diversity=1.000000 coarse_diversity=0.026549 levels=1
+[LEVEL] game=r11l from=0 to=1 actions=0 exact_unique_states=0 coarse_unique_states=0 exact_diversity=0.000000 coarse_diversity=0.000000 levels=1
+[LIFE] game=r11l result=GAME_OVER failed_life=1 actions=60 exact_unique_states=60 coarse_unique_states=2 exact_diversity=1.000000 coarse_diversity=0.033333 levels=1
+[LEVEL] game=r11l from=0 to=1 actions=0 exact_unique_states=0 coarse_unique_states=0 exact_diversity=0.000000 coarse_diversity=0.000000 levels=1
+[23/25] collecting sp80
+2026-08-19 07:12:24 | INFO | Successfully fetched metadata for game sp80
+2026-08-19 07:12:24 | INFO | Successfully loaded game class Sp80 from environment_files/sp80/589a99af/sp80.py
+[LIFE] game=sp80 result=GAME_OVER failed_life=1 actions=20 exact_unique_states=20 coarse_unique_states=3 exact_diversity=1.000000 coarse_diversity=0.150000 levels=0
+[LIFE] game=sp80 result=GAME_OVER failed_life=2 actions=30 exact_unique_states=30 coarse_unique_states=6 exact_diversity=1.000000 coarse_diversity=0.200000 levels=0
+[LIFE] game=sp80 result=GAME_OVER failed_life=3 actions=5 exact_unique_states=5 coarse_unique_states=1 exact_diversity=1.000000 coarse_diversity=0.200000 levels=0
+[LIFE] game=sp80 result=GAME_OVER failed_life=4 actions=21 exact_unique_states=21 coarse_unique_states=4 exact_diversity=1.000000 coarse_diversity=0.190476 levels=0
+[LIFE] game=sp80 result=GAME_OVER failed_life=5 actions=30 exact_unique_states=30 coarse_unique_states=3 exact_diversity=1.000000 coarse_diversity=0.100000 levels=0
+[LIFE] game=sp80 result=GAME_OVER failed_life=6 actions=30 exact_unique_states=30 coarse_unique_states=6 exact_diversity=1.000000 coarse_diversity=0.200000 levels=0
+[LIFE] game=sp80 result=GAME_OVER failed_life=7 actions=29 exact_unique_states=29 coarse_unique_states=4 exact_diversity=1.000000 coarse_diversity=0.137931 levels=0
+[24/25] collecting tu93
+2026-08-19 07:12:25 | INFO | Successfully fetched metadata for game tu93
+2026-08-19 07:12:25 | INFO | Successfully loaded game class Tu93 from environment_files/tu93/0768757b/tu93.py
+[LIFE] game=tu93 result=GAME_OVER failed_life=1 actions=82 exact_unique_states=58 coarse_unique_states=1 exact_diversity=0.707317 coarse_diversity=0.012195 levels=0
+[LIFE] game=tu93 result=GAME_OVER failed_life=2 actions=81 exact_unique_states=56 coarse_unique_states=1 exact_diversity=0.691358 coarse_diversity=0.012346 levels=0
+[25/25] collecting tn36
+2026-08-19 07:12:26 | INFO | Successfully fetched metadata for game tn36
+2026-08-19 07:12:26 | INFO | Successfully loaded game class Tn36 from environment_files/tn36/ef4dde99/tn36.py
+wrote 5025 transitions to data/v26_seed1001.npz

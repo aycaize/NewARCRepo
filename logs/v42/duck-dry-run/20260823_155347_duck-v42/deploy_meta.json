@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "target_class": "taaf.deploy_kaggle.KaggleTarget",
+  "target_config": {
+    "username": "ayagler",
+    "kernel_slug": "duck-v42",
+    "kernel_title": "duck-v42",
+    "dataset_ref": "ayagler/taaf-duck-v42-source",
+    "additional_dataset_sources": [],
+    "additional_kernel_sources": [],
+    "setup_commands": [],
+    "teardown_commands": [],
+    "extra_source_repos": [
+      "/home/guler/ARC-AGI-3-Kaggle-Starter/vendor/duck-harness/ARC3-Inference",
+      "/home/guler/ARC-AGI-3-Kaggle-Starter/vendor/duck-harness/tufa-arc-agi-framework"
+    ],
+    "run_as_submission": false,
+    "make_share_version": false,
+    "public": false,
+    "enable_internet": false,
+    "cpu_only": false,
+    "accelerator": "NvidiaRtxPro6000",
+    "max_runtime_s": 32400.0,
+    "kernel_push_timeout_s": null,
+    "dataset_version_message": "Update duck-v42 TAAF source bundle.",
+    "dry_run": true,
+    "kernel_id": "ayagler/duck-v42",
+    "source_dataset_ref": "ayagler/taaf-duck-v42-source",
+    "uploaded": false,
+    "actual_run_as_submission": false,
+    "is_competition_rerun": false
+  },
+  "handle_class": "taaf.deploy_kaggle.KaggleHandle",
+  "job_id": "ayagler/duck-v42",
+  "benchmark_label": "duck-v42",
+  "started_at": "2026-08-23T15:53:47.594620",
+  "host": "GlerAilesi",
+  "pid": 110
+}
