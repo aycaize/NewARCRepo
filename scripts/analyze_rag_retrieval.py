@@ -28,6 +28,7 @@ class MemoryRecord:
     changed_cells: int
     component_delta: str
     dominant_transition: str
+    change_location: str
     board_changed: bool
     immediate_outcome: str
     success_context: bool = False
@@ -150,6 +151,29 @@ def transition_features(
     return changed, f"{source}->{target}"
 
 
+def location_class(before: list[list[int]], after: list[list[int]], edge_frac: float = 0.2) -> str:
+    height = len(before)
+    width = len(before[0]) if height else 0
+    changed_rows: list[int] = []
+    changed_cols: list[int] = []
+    for r, (before_row, after_row) in enumerate(zip(before, after)):
+        for c, (source, target) in enumerate(zip(before_row, after_row)):
+            if source != target:
+                changed_rows.append(r)
+                changed_cols.append(c)
+    if not changed_rows:
+        return "none"
+    center_r = (min(changed_rows) + max(changed_rows)) / 2
+    center_c = (min(changed_cols) + max(changed_cols)) / 2
+    near_top_bottom = center_r < height * edge_frac or center_r > height * (1 - edge_frac)
+    near_left_right = center_c < width * edge_frac or center_c > width * (1 - edge_frac)
+    if near_top_bottom and near_left_right:
+        return "corner"
+    if near_top_bottom or near_left_right:
+        return "edge"
+    return "center"
+
+
 def load_records(artifacts_dir: Path) -> list[MemoryRecord]:
     records: list[MemoryRecord] = []
     by_game: dict[str, list[MemoryRecord]] = {}
@@ -172,6 +196,7 @@ def load_records(artifacts_dir: Path) -> list[MemoryRecord]:
                 continue
             current_components = components(board)
             changed, dominant = transition_features(previous_board, board)
+            location = location_class(previous_board, board)
             if event.get("level_completed"):
                 outcome = "level_up"
             elif event.get("game_over"):
@@ -190,6 +215,7 @@ def load_records(artifacts_dir: Path) -> list[MemoryRecord]:
                 changed_cells=changed,
                 component_delta=bucket_delta(current_components - int(previous_components)),
                 dominant_transition=dominant,
+                change_location=location,
                 board_changed=bool(event.get("board_changed", changed > 0)),
                 immediate_outcome=outcome,
             )
@@ -222,6 +248,7 @@ def similarity(query: MemoryRecord, candidate: MemoryRecord) -> float:
     score += 2.0 * (query.change_bucket == candidate.change_bucket)
     score += 1.5 * (query.component_delta == candidate.component_delta)
     score += 1.0 * (query.dominant_transition == candidate.dominant_transition)
+    score += 1.0 * (query.change_location == candidate.change_location)
     score += 0.5 * (query.board_changed == candidate.board_changed)
     if query.changed_cells or candidate.changed_cells:
         scale = max(query.changed_cells, candidate.changed_cells, 1)
@@ -376,6 +403,7 @@ def main() -> None:
                 "changed_cells": record.changed_cells,
                 "component_delta": record.component_delta,
                 "dominant_transition": record.dominant_transition,
+                "change_location": record.change_location,
                 "board_changed": record.board_changed,
                 "immediate_outcome": record.immediate_outcome,
             }
